@@ -1,6 +1,13 @@
 <div align="center">
 
-![Ismail Mnifil Portfolio Banner](https://capsule-render.vercel.app/api?type=waving&color=0:18033c,50:6c14f5,100:a518f0&height=210&section=header&text=Ismail%20Mnifil&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20JavaScript%20Developer%20%26%20IT%20Consultant&descSize=17&descAlignY=60&animation=fadeIn)
+<img src="public/favicon.svg" alt="Ismail Mnifil Logo" width="84" height="84" />
+
+<h1>Ismail Mnifil</h1>
+
+<p>
+  <strong>Full-Stack JavaScript Developer &amp; IT Consultant</strong><br />
+  Building scalable web apps, Electron desktop tools, offline-first PWAs, and real-time P2P systems.
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/React-JavaScript%20ES6%2B-6c14f5?style=flat-square&logo=react&logoColor=white" alt="React" />
